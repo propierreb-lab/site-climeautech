@@ -1,0 +1,9 @@
+# Secrets locaux — jamais sur GitHub
+.env
+.env.local
+.env.*.local
+
+# Fichiers système
+Thumbs.db
+.DS_Store
+desktop.ini
